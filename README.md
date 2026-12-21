@@ -1,7 +1,8 @@
 # advent-christmas-ornament
 
-<img width="747" height="516" alt="Screenshot from 2026-12-20 15-16-30" src="https://github.com/user-attachments/assets/0246abc5-0d4b-4742-b000-dbe7deb51d25" />
-<img width="793" height="519" alt="Screenshot from 2026-12-20 15-16-18" src="https://github.com/user-attachments/assets/0c4be50e-7605-468b-a36d-fb0a6a3e2cd2" />
+<img width="680" height="500" alt="Screenshot from 2026-12-20 21-47-17" src="https://github.com/user-attachments/assets/4979baab-9af8-458a-ad3a-06e7df995a32" />
+<img width="714" height="494" alt="Screenshot from 2026-12-20 21-47-25" src="https://github.com/user-attachments/assets/1175be67-6320-42dc-9951-9dcb9ef03165" />
+
 this is an led chaser made for day 6 of the hackclub advent! it is made to look like a frame from [this music video](https://www.youtube.com/watch?v=243vPl8HdVk). i think it turned out great!!
 
 here is the schematic and pcb:
