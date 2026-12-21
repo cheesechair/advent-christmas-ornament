@@ -6,8 +6,8 @@
 this is an led chaser made for day 6 of the hackclub advent! it is made to look like a frame from [this music video](https://www.youtube.com/watch?v=243vPl8HdVk). i think it turned out great!!
 
 here is the schematic and pcb:
-<img width="1151" height="809" alt="Screenshot from 2026-12-20 15-54-21" src="https://github.com/user-attachments/assets/6bc63931-290a-40c3-a46d-9229fed2781f" />
-<img width="1091" height="629" alt="Screenshot from 2026-12-20 15-54-33" src="https://github.com/user-attachments/assets/5bf17c50-1feb-44cb-b04f-1567d2ec72c5" />
+<img width="1285" height="698" alt="Screenshot from 2026-12-20 22-01-54" src="https://github.com/user-attachments/assets/81547261-9d64-45c6-a431-5b0c6afba374" />
+<img width="1225" height="826" alt="Screenshot from 2026-12-20 22-02-06" src="https://github.com/user-attachments/assets/f1350c08-d356-456b-a5eb-a5a5e3c9ba54" />
 
 bill of materials:
 it costs $2.00 to get it manufactured at jlcpbc!
